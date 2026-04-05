@@ -6,13 +6,13 @@ import { HeroPage } from "./pages/HeroPage";
 import { EpisodePage } from "./pages/EpisodePage";
 import { LocationPage } from "./pages/LocationPage";
 
-import { heroesLoader } from "./pages/HeroesLoader";
-import { locationsLoader } from "./pages/LocationsLoader";
-import { episodesLoader } from "./pages/EpisodesLoader";
+import { heroesLoader } from "./loaders/HeroesLoader";
+import { locationsLoader } from "./loaders/LocationsLoader";
+import { episodesLoader } from "./loaders/EpisodesLoader";
 
-import { heroLoader } from "./pages/HeroLoader";
-import { episodeLoader } from "./pages/EpisodeLoader";
-import { locationLoader } from "./pages/LocationLoader";
+import { heroLoader } from "./loaders/HeroLoader";
+import { episodeLoader } from "./loaders/EpisodeLoader";
+import { locationLoader } from "./loaders/LocationLoader";
 
 export const router = createBrowserRouter([
 	{
